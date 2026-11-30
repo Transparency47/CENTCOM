@@ -1,6 +1,57 @@
 {
-  "generatedAt": "2026-11-29T21:35:35.915976+00:00",
+  "generatedAt": "2026-11-30T03:11:44.440029+00:00",
   "records": [
+    {
+      "category": "Videos",
+      "date": "2026-11-30",
+      "id": "centcom:7e878eae7757d895",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2026-11-30T03:11:43.715420Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2611/DOD_112179262/DOD_112179262-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1031238",
+        "remotePath": "archive/centcom/DOD_112179262-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112179262-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2611/1031238/DOD_112179262.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2026/11/30/1031238/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1031238/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
+      "summary": "U.S. Central Command (CENTCOM) forces struck an Iranian unmanned surface vessel attempting to lay sea mines in the Strait of Hormuz, Nov. 29. American forces observed Iran\u2019s Islamic Revolutionary Guard Corps (IRGC) launch the sea drone, and a U.S. military aircraft launched a pre",
+      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+    },
+    {
+      "category": "News Articles",
+      "date": "2026-11-29",
+      "id": "centcom:c9dba01a85f3520a",
+      "kind": "centcom_news_article",
+      "metadata": {
+        "articleId": "4660734",
+        "dateAccessed": "2026-11-30T03:11:19.435385Z",
+        "language": "English",
+        "section": "News Articles"
+      },
+      "path": "News Articles/2026/11/29/4660734_U_S_Forces_Destroy_IRGC_Sea_Drone_to_Disrupt_Mine_Laying_Attempt_in_Strait_of_Hormuz.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+      "summary": null,
+      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-11-29",
+      "id": "centcom:fdba877a28208540",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4660734",
+        "dateAccessed": "2026-11-30T03:11:22.088014Z",
+        "language": "English",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/English/2026/11/29/4660734_U_S_Forces_Destroy_IRGC_Sea_Drone_to_Disrupt_Mine_Laying_Attempt_in_Strait_of_Hormuz.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4660734/us-forces-destroy-irgc-sea-drone-to-disrupt-mine-laying-attempt-in-strait-of-ho/",
+      "summary": null,
+      "title": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz"
+    },
     {
       "category": "Public Releases",
       "date": "2026-11-27",
