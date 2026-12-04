@@ -1,6 +1,89 @@
 {
-  "generatedAt": "2026-12-04T13:31:17.179421+00:00",
+  "generatedAt": "2026-12-04T21:51:24.073057+00:00",
   "records": [
+    {
+      "category": "Public Releases",
+      "date": "2026-12-04",
+      "id": "centcom:33e8239c11dc2426",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4669287",
+        "dateAccessed": "2026-12-04T21:51:10.845232Z",
+        "language": "Farsi",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Farsi/2026/12/04/4669287_untitled.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/FARSI-PUBLIC-RELEASES/Farsi-Press-Release-View/Article/4669287/",
+      "summary": null,
+      "title": "\u0646\u06cc\u0631\u0648\u0647\u0627\u06cc \u0633\u0646\u062a\u200c\u06a9\u0627\u0645 \u062f\u0648\u0645\u06cc\u0646 \u0634\u0646\u0627\u0648\u0631 \u0628\u062f\u0648\u0646\u200c\u0633\u0631\u0646\u0634\u06cc\u0646 \u062f\u0631\u06cc\u0627\u06cc\u06cc \u0633\u067e\u0627\u0647 \u067e\u0627\u0633\u062f\u0627\u0631\u0627\u0646 \u0631\u0627 \u06a9\u0647 \u062f\u0631 \u062d\u0627\u0644 \u0645\u06cc\u0646\u200c\u06af\u0630\u0627\u0631\u06cc \u0628\u0648\u062f\u060c \u0645\u0646\u0647\u062f\u0645 \u06a9\u0631\u062f\u0646\u062f"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-04",
+      "id": "centcom:89513239fbd9e36e",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4669291",
+        "dateAccessed": "2026-12-04T21:51:08.518156Z",
+        "language": "Hebrew",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Hebrew/2026/12/04/4669291_untitled.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/HEBREW-PUBLIC-RELEASES/Hebrew-Press-Release-View/Article/4669291/",
+      "summary": null,
+      "title": "\u05db\u05d5\u05d7\u05d5\u05ea \u05e4\u05d9\u05e7\u05d5\u05d3 \u05d4\u05de\u05e8\u05db\u05d6 \u05e9\u05dc \u05d0\u05e8\u05d4\u05f4\u05d1 \u05d4\u05e9\u05de\u05d9\u05d3\u05d5 \u05db\u05dc\u05d9 \u05e9\u05d9\u05d8 \u05d1\u05dc\u05ea\u05d9 \u05de\u05d0\u05d5\u05d9\u05e9 \u05e9\u05e0\u05d9 \u05e9\u05dc \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d4\u05de\u05d4\u05e4\u05db\u05d4 \u05e9\u05e0\u05d5\u05e2\u05d3 \u05dc\u05d4\u05e0\u05d7\u05ea \u05de\u05d5\u05e7\u05e9\u05d9\u05dd \u05d9\u05de\u05d9\u05d9\u05dd"
+    },
+    {
+      "category": "Videos",
+      "date": "2026-12-04",
+      "id": "centcom:dafffc87f418317a",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2026-12-04T21:51:23.170402Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112191092/DOD_112191092-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1031804",
+        "remotePath": "archive/centcom/DOD_112191092-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112191092-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1031804/DOD_112191092.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2026/12/04/1031804/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1031804/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone",
+      "summary": "CENTCOM forces struck another Iranian sea drone attempting to lay mines in the Strait of Hormuz, Dec. 3. A U.S. military aircraft destroyed the unmanned vessel after the Islamic Revolutionary Guard Corps launched the drone from Iran's central coastal region, marking the second ti",
+      "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone"
+    },
+    {
+      "category": "News Articles",
+      "date": "2026-12-04",
+      "id": "centcom:b3b86f82d8ef4eb9",
+      "kind": "centcom_news_article",
+      "metadata": {
+        "articleId": "4669009",
+        "dateAccessed": "2026-12-04T21:51:01.774235Z",
+        "language": "English",
+        "section": "News Articles"
+      },
+      "path": "News Articles/2026/12/04/4669009_CENTCOM_Forces_Destroy_2nd_IRGC_Mine_Laying_Sea_Drone.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669009/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone/",
+      "summary": null,
+      "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-04",
+      "id": "centcom:986a29d92f1312fc",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4669009",
+        "dateAccessed": "2026-12-04T21:51:03.875203Z",
+        "language": "English",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/English/2026/12/04/4669009_CENTCOM_Forces_Destroy_2nd_IRGC_Mine_Laying_Sea_Drone.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669009/centcom-forces-destroy-2nd-irgc-mine-laying-sea-drone/",
+      "summary": null,
+      "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone"
+    },
     {
       "category": "Videos",
       "date": "2026-11-30",
