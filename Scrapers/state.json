@@ -420,6 +420,12 @@
       "path": "News Articles/2026/12/04/4669009_CENTCOM_Forces_Destroy_2nd_IRGC_Mine_Laying_Sea_Drone.md",
       "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone"
     },
+    "news:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669680/us-disables-commercial-tanker-attempting-to-violate-blockade-against-iran/": {
+      "dateAccessed": "2026-12-06T21:11:25.588378Z",
+      "datePublished": "2026-12-06T00:00:00Z",
+      "path": "News Articles/2026/12/06/4669680_U_S_Disables_Commercial_Tanker_Attempting_to_Violate_Blockade_Against_Iran.md",
+      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran"
+    },
     "releases:Arabic:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/ARABIC-PUBLIC-RELEASES/Arabic-Public-Release-View/Article/4321277/": {
       "dateAccessed": "2026-06-02T21:52:42.767247Z",
       "datePublished": "2025-08-21T00:00:00Z",
@@ -2075,6 +2081,12 @@
       "datePublished": "2026-12-04T00:00:00Z",
       "path": "Public Releases/English/2026/12/04/4669009_CENTCOM_Forces_Destroy_2nd_IRGC_Mine_Laying_Sea_Drone.md",
       "title": "CENTCOM Forces Destroy 2nd IRGC Mine-Laying Sea Drone"
+    },
+    "releases:English:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4669680/us-disables-commercial-tanker-attempting-to-violate-blockade-against-iran/": {
+      "dateAccessed": "2026-12-06T21:11:28.175361Z",
+      "datePublished": "2026-12-06T00:00:00Z",
+      "path": "Public Releases/English/2026/12/06/4669680_U_S_Disables_Commercial_Tanker_Attempting_to_Violate_Blockade_Against_Iran.md",
+      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran"
     },
     "releases:Farsi:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/FARSI-PUBLIC-RELEASES/Farsi-Press-Release-View/Article/4322267/": {
       "dateAccessed": "2026-06-02T21:53:55.513443Z",
@@ -5883,6 +5895,13 @@
       "remotePath": "archive/centcom/DOD_112191092-1920x1080-6000k.mp4",
       "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112191092-1920x1080-6000k.mp4",
       "title": "CENTCOM Forces Destroy 2nd IRGC Mine-laying Sea Drone"
+    },
+    "1031919": {
+      "datePublished": "2026-12-06T19:50:39Z",
+      "path": "Videos/2026/12/06/1031919/README.md",
+      "remotePath": "archive/centcom/DOD_112194695-1920x1080-6000k.mp4",
+      "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112194695-1920x1080-6000k.mp4",
+      "title": "U.S. Disables Commercial Tanker Attempting to Violate Blockade Against Iran"
     },
     "952789": {
       "datePublished": "2025-02-18T21:07:27Z",
