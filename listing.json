@@ -1,6 +1,86 @@
 {
-  "generatedAt": "2026-12-09T02:19:20.648464+00:00",
+  "generatedAt": "2026-12-09T16:03:47.574544+00:00",
   "records": [
+    {
+      "category": "Public Releases",
+      "date": "2026-12-09",
+      "id": "centcom:6f3d2738c0378257",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4671940",
+        "dateAccessed": "2026-12-09T16:03:38.685756Z",
+        "language": "Farsi",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Farsi/2026/12/09/4671940_untitled.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/FARSI-PUBLIC-RELEASES/Farsi-Press-Release-View/Article/4671940/",
+      "summary": null,
+      "title": "\u0633\u0646\u062a\u06a9\u0627\u0645 \u062f\u0648\u0645\u06cc\u0646 \u0627\u0646\u062c\u0645\u0646 \u0635\u0646\u0639\u062a\u06cc \u0631\u0627 \u0628\u0627 \u0647\u062f\u0641 \u0627\u0631\u062a\u0642\u0627\u06cc \u0647\u0645\u06a9\u0627\u0631\u06cc\u200c\u0647\u0627\u06cc \u062f\u0631\u06cc\u0627\u06cc\u06cc \u062f\u0631 \u062e\u0627\u0648\u0631\u0645\u06cc\u0627\u0646\u0647 \u0628\u0631\u06af\u0632\u0627\u0631 \u0645\u06cc\u200c\u06a9\u0646\u062f"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-09",
+      "id": "centcom:8b90ee3ae74ce1a0",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4671949",
+        "dateAccessed": "2026-12-09T16:03:34.331584Z",
+        "language": "Arabic",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Arabic/2026/12/09/4671949_untitled.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/ARABIC-PUBLIC-RELEASES/Arabic-Public-Release-View/Article/4671949/",
+      "summary": null,
+      "title": "\u0627\u0644\u0642\u064a\u0627\u062f\u0629 \u0627\u0644\u0645\u0631\u0643\u0632\u064a\u0629 \u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u0629 \u062a\u0633\u062a\u0636\u064a\u0641 \u0645\u0646\u062a\u062f\u0649 \u0627\u0644\u0635\u0646\u0627\u0639\u0629 \u0627\u0644\u062b\u0627\u0646\u064a \u0644\u062a\u0639\u0632\u064a\u0632 \u0627\u0644\u062a\u0639\u0627\u0648\u0646 \u0627\u0644\u0628\u062d\u0631\u064a \u0641\u064a \u0627\u0644\u0634\u0631\u0642 \u0627\u0644\u0623\u0648\u0633\u0637"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-09",
+      "id": "centcom:dc2f00b2ae25bbfc",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4671954",
+        "dateAccessed": "2026-12-09T16:03:37.202355Z",
+        "language": "Hebrew",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Hebrew/2026/12/09/4671954_untitled.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/HEBREW-PUBLIC-RELEASES/Hebrew-Press-Release-View/Article/4671954/",
+      "summary": null,
+      "title": "\u05e4\u05d9\u05e7\u05d5\u05d3 \u05d4\u05de\u05e8\u05db\u05d6 \u05e9\u05dc \u05d0\u05e8\u05d4\u05f4\u05d1 \u05de\u05d0\u05e8\u05d7 \u05d0\u05ea \u05e4\u05d5\u05e8\u05d5\u05dd \u05d4\u05ea\u05e2\u05e9\u05d9\u05d9\u05d4 \u05d4\u05e9\u05e0\u05d9 \u05dc\u05e7\u05d9\u05d3\u05d5\u05dd \u05e9\u05d9\u05ea\u05d5\u05e3 \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05d9\u05de\u05d9 \u05d1\u05de\u05d6\u05e8\u05d7 \u05d4\u05ea\u05d9\u05db\u05d5\u05df"
+    },
+    {
+      "category": "News Articles",
+      "date": "2026-12-09",
+      "id": "centcom:04a37f7009d19764",
+      "kind": "centcom_news_article",
+      "metadata": {
+        "articleId": "4671925",
+        "dateAccessed": "2026-12-09T16:03:33.068188Z",
+        "language": "English",
+        "section": "News Articles"
+      },
+      "path": "News Articles/2026/12/09/4671925_CENTCOM_Hosts_2nd_Industry_Forum_to_Promote_Maritime_Cooperation_in_Middle_East.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4671925/centcom-hosts-2nd-industry-forum-to-promote-maritime-cooperation-in-middle-east/",
+      "summary": null,
+      "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-09",
+      "id": "centcom:21e88d9502ea7db6",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4671925",
+        "dateAccessed": "2026-12-09T16:03:33.973069Z",
+        "language": "English",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/English/2026/12/09/4671925_CENTCOM_Hosts_2nd_Industry_Forum_to_Promote_Maritime_Cooperation_in_Middle_East.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4671925/centcom-hosts-2nd-industry-forum-to-promote-maritime-cooperation-in-middle-east/",
+      "summary": null,
+      "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East"
+    },
     {
       "category": "Public Releases",
       "date": "2026-12-06",
