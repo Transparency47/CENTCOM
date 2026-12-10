@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-10T06:34:44.296800+00:00",
+  "generatedAt": "2026-12-10T23:48:19.741612+00:00",
   "records": [
+    {
+      "category": "Videos",
+      "date": "2026-12-10",
+      "id": "centcom:77a2064e40ede844",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2026-12-10T23:48:19.164416Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112206142/DOD_112206142-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1032617",
+        "remotePath": "archive/centcom/DOD_112206142-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112206142-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1032617/DOD_112206142.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2026/12/10/1032617/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1032617/update-centcom-commander",
+      "summary": "Adm. Brad Cooper, CENTCOM commander, provides an update, Dec. 10, 2026. (U.S. Central Command video)",
+      "title": "Update from CENTCOM Commander"
+    },
     {
       "category": "Public Releases",
       "date": "2026-12-09",
