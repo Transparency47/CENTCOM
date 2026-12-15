@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:02:10.834974+00:00",
+  "generatedAt": "2026-12-15T16:27:36.434120+00:00",
   "records": [
     {
       "category": "Videos",
@@ -181,6 +181,22 @@
       "title": "\u05d0\u05e8\u05e6\u05d5\u05ea \u05d4\u05d1\u05e8\u05d9\u05ea \u05d4\u05e9\u05d1\u05d9\u05ea\u05d4 \u05de\u05db\u05dc\u05d9\u05ea \u05e0\u05e4\u05d8 \u05de\u05e1\u05d7\u05e8\u05d9\u05ea \u05e9\u05e0\u05d9\u05e1\u05ea\u05d4 \u05dc\u05d4\u05e4\u05e8 \u05d0\u05ea \u05d4\u05de\u05e6\u05d5\u05e8 \u05e0\u05d2\u05d3 \u05d0\u05d9\u05e8\u05d0\u05df"
     },
     {
+      "category": "Public Releases",
+      "date": "2026-12-06",
+      "id": "centcom:3bbb4e719894385d",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4677954",
+        "dateAccessed": "2026-12-15T16:27:17.006838Z",
+        "language": "Russian",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Russian/2026/12/06/4677954_untitled.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/RUSSIAN-PUBLIC-RELEASES/Russian-Press-Release-View/Article/4677954/",
+      "summary": null,
+      "title": "\u0421\u0428\u0410 \u0432\u044b\u0432\u0435\u043b\u0438 \u0438\u0437 \u0441\u0442\u0440\u043e\u044f \u043a\u043e\u043c\u043c\u0435\u0440\u0447\u0435\u0441\u043a\u0438\u0439 \u0442\u0430\u043d\u043a\u0435\u0440, \u043f\u044b\u0442\u0430\u0432\u0448\u0438\u0439\u0441\u044f \u043d\u0430\u0440\u0443\u0448\u0438\u0442\u044c \u043c\u043e\u0440\u0441\u043a\u0443\u044e \u0431\u043b\u043e\u043a\u0430\u0434\u0443 \u0418\u0440\u0430\u043d\u0430"
+    },
+    {
       "category": "News Articles",
       "date": "2026-12-06",
       "id": "centcom:7cbd678e117583f2",
@@ -294,6 +310,22 @@
       "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/HEBREW-PUBLIC-RELEASES/Hebrew-Press-Release-View/Article/4669291/",
       "summary": null,
       "title": "\u05db\u05d5\u05d7\u05d5\u05ea \u05e4\u05d9\u05e7\u05d5\u05d3 \u05d4\u05de\u05e8\u05db\u05d6 \u05e9\u05dc \u05d0\u05e8\u05d4\u05f4\u05d1 \u05d4\u05e9\u05de\u05d9\u05d3\u05d5 \u05db\u05dc\u05d9 \u05e9\u05d9\u05d8 \u05d1\u05dc\u05ea\u05d9 \u05de\u05d0\u05d5\u05d9\u05e9 \u05e9\u05e0\u05d9 \u05e9\u05dc \u05de\u05e9\u05de\u05e8\u05d5\u05ea \u05d4\u05de\u05d4\u05e4\u05db\u05d4 \u05e9\u05e0\u05d5\u05e2\u05d3 \u05dc\u05d4\u05e0\u05d7\u05ea \u05de\u05d5\u05e7\u05e9\u05d9\u05dd \u05d9\u05de\u05d9\u05d9\u05dd"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-04",
+      "id": "centcom:847c7e2d61b564eb",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4677928",
+        "dateAccessed": "2026-12-15T16:27:17.375598Z",
+        "language": "Russian",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Russian/2026/12/04/4677928_untitled.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/RUSSIAN-PUBLIC-RELEASES/Russian-Press-Release-View/Article/4677928/",
+      "summary": null,
+      "title": "\u0412\u043e\u0435\u043d\u043d\u044b\u0435 \u0421\u0428\u0410 \u0443\u043d\u0438\u0447\u0442\u043e\u0436\u0438\u043b\u0438 \u0432\u0442\u043e\u0440\u043e\u0439 \u0438\u0440\u0430\u043d\u0441\u043a\u0438\u0439 \u043c\u043e\u0440\u0441\u043a\u043e\u0439 \u0431\u0435\u0441\u043f\u0438\u043b\u043e\u0442\u043d\u0438\u043a \u041a\u0421\u0418\u0420, \u043f\u0440\u0435\u0434\u043e\u0442\u0432\u0440\u0430\u0442\u0438\u0432 \u043f\u043e\u043f\u044b\u0442\u043a\u0443 \u043c\u0438\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u041e\u0440\u043c\u0443\u0437\u0441\u043a\u043e\u0433\u043e \u043f\u0440\u043e\u043b\u0438\u0432\u0430"
     },
     {
       "category": "Videos",
