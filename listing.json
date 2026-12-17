@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T14:03:12.635339+00:00",
+  "generatedAt": "2026-12-17T19:34:25.276845+00:00",
   "records": [
     {
       "category": "Videos",
@@ -83,6 +83,22 @@
       "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/HEBREW-PUBLIC-RELEASES/Hebrew-Press-Release-View/Article/4671954/",
       "summary": null,
       "title": "\u05e4\u05d9\u05e7\u05d5\u05d3 \u05d4\u05de\u05e8\u05db\u05d6 \u05e9\u05dc \u05d0\u05e8\u05d4\u05f4\u05d1 \u05de\u05d0\u05e8\u05d7 \u05d0\u05ea \u05e4\u05d5\u05e8\u05d5\u05dd \u05d4\u05ea\u05e2\u05e9\u05d9\u05d9\u05d4 \u05d4\u05e9\u05e0\u05d9 \u05dc\u05e7\u05d9\u05d3\u05d5\u05dd \u05e9\u05d9\u05ea\u05d5\u05e3 \u05d4\u05e4\u05e2\u05d5\u05dc\u05d4 \u05d4\u05d9\u05de\u05d9 \u05d1\u05de\u05d6\u05e8\u05d7 \u05d4\u05ea\u05d9\u05db\u05d5\u05df"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-09",
+      "id": "centcom:870bb935d03ce3b6",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4680902",
+        "dateAccessed": "2026-12-17T19:34:11.125773Z",
+        "language": "Russian",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/Russian/2026/12/09/4680902_CENTCOM.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/RUSSIAN-PUBLIC-RELEASES/Russian-Press-Release-View/Article/4680902/centcom/",
+      "summary": null,
+      "title": "CENTCOM \u043f\u0440\u043e\u0432\u043e\u0434\u0438\u0442 \u0432\u0442\u043e\u0440\u043e\u0439 \u043e\u0442\u0440\u0430\u0441\u043b\u0435\u0432\u043e\u0439 \u0444\u043e\u0440\u0443\u043c \u043f\u043e \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044e \u043c\u043e\u0440\u0441\u043a\u043e\u0433\u043e \u0441\u043e\u0442\u0440\u0443\u0434\u043d\u0438\u0447\u0435\u0441\u0442\u0432\u0430 \u043d\u0430 \u0411\u043b\u0438\u0436\u043d\u0435\u043c \u0412\u043e\u0441\u0442\u043e\u043a\u0435"
     },
     {
       "category": "News Articles",
