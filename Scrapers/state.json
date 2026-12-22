@@ -432,6 +432,12 @@
       "path": "News Articles/2026/12/09/4671925_CENTCOM_Hosts_2nd_Industry_Forum_to_Promote_Maritime_Cooperation_in_Middle_East.md",
       "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East"
     },
+    "news:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4684573/us-forces-disable-non-compliant-merchant-vessel-in-gulf-of-oman/": {
+      "dateAccessed": "2026-12-22T23:42:35.273416Z",
+      "datePublished": "2026-12-22T00:00:00Z",
+      "path": "News Articles/2026/12/22/4684573_U_S_Forces_Disable_Non_Compliant_Merchant_Vessel_in_Gulf_of_Oman.md",
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman"
+    },
     "releases:Arabic:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/ARABIC-PUBLIC-RELEASES/Arabic-Public-Release-View/Article/4321277/": {
       "dateAccessed": "2026-06-02T21:52:42.767247Z",
       "datePublished": "2025-08-21T00:00:00Z",
@@ -2117,6 +2123,12 @@
       "datePublished": "2026-12-09T00:00:00Z",
       "path": "Public Releases/English/2026/12/09/4671925_CENTCOM_Hosts_2nd_Industry_Forum_to_Promote_Maritime_Cooperation_in_Middle_East.md",
       "title": "CENTCOM Hosts 2nd Industry Forum to Promote Maritime Cooperation in Middle East"
+    },
+    "releases:English:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4684573/us-forces-disable-non-compliant-merchant-vessel-in-gulf-of-oman/": {
+      "dateAccessed": "2026-12-22T23:42:37.038101Z",
+      "datePublished": "2026-12-22T00:00:00Z",
+      "path": "Public Releases/English/2026/12/22/4684573_U_S_Forces_Disable_Non_Compliant_Merchant_Vessel_in_Gulf_of_Oman.md",
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman"
     },
     "releases:Farsi:https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/FARSI-PUBLIC-RELEASES/Farsi-Press-Release-View/Article/4322267/": {
       "dateAccessed": "2026-06-02T21:53:55.513443Z",
@@ -6006,6 +6018,13 @@
       "remotePath": "archive/centcom/DOD_112235069-1920x1080-6000k.mp4",
       "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112235069-1920x1080-6000k.mp4",
       "title": "CENTCOM Commander Completed Middle East Trip"
+    },
+    "1034164": {
+      "datePublished": "2026-12-22T20:50:47Z",
+      "path": "Videos/2026/12/22/1034164/README.md",
+      "remotePath": "archive/centcom/DOD_112235480-1920x1080-6000k.mp4",
+      "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112235480-1920x1080-6000k.mp4",
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman"
     },
     "952789": {
       "datePublished": "2025-02-18T21:07:27Z",

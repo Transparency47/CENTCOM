@@ -1,6 +1,57 @@
 {
-  "generatedAt": "2026-12-22T18:54:18.427833+00:00",
+  "generatedAt": "2026-12-22T23:43:00.090774+00:00",
   "records": [
+    {
+      "category": "News Articles",
+      "date": "2026-12-22",
+      "id": "centcom:43920630f8065f6f",
+      "kind": "centcom_news_article",
+      "metadata": {
+        "articleId": "4684573",
+        "dateAccessed": "2026-12-22T23:42:35.273416Z",
+        "language": "English",
+        "section": "News Articles"
+      },
+      "path": "News Articles/2026/12/22/4684573_U_S_Forces_Disable_Non_Compliant_Merchant_Vessel_in_Gulf_of_Oman.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4684573/us-forces-disable-non-compliant-merchant-vessel-in-gulf-of-oman/",
+      "summary": null,
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-22",
+      "id": "centcom:1717b68f2cfb7007",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4684573",
+        "dateAccessed": "2026-12-22T23:42:37.038101Z",
+        "language": "English",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/English/2026/12/22/4684573_U_S_Forces_Disable_Non_Compliant_Merchant_Vessel_in_Gulf_of_Oman.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4684573/us-forces-disable-non-compliant-merchant-vessel-in-gulf-of-oman/",
+      "summary": null,
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman"
+    },
+    {
+      "category": "Videos",
+      "date": "2026-12-22",
+      "id": "centcom:742d58bb2479d4e8",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2026-12-22T23:42:59.210458Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112235480/DOD_112235480-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034164",
+        "remotePath": "archive/centcom/DOD_112235480-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112235480-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1034164/DOD_112235480.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2026/12/22/1034164/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034164/us-forces-disable-non-compliant-merchant-vessel-gulf-oman",
+      "summary": "U.S. Central Command (CENTCOM) forces disabled a commercial cargo vessel in the Gulf of Oman, Dec. 22, after the ship's crew ignored repeated warnings and attempted to violate the ongoing naval blockade against Iran. A U.S. military aircraft struck the stern of Panama-flagged M/V",
+      "title": "U.S. Forces Disable Non-Compliant Merchant Vessel in Gulf of Oman"
+    },
     {
       "category": "Videos",
       "date": "2026-12-22",
