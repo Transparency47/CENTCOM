@@ -1,6 +1,25 @@
 {
-  "generatedAt": "2026-12-22T11:06:21.835670+00:00",
+  "generatedAt": "2026-12-22T18:54:18.427833+00:00",
   "records": [
+    {
+      "category": "Videos",
+      "date": "2026-12-22",
+      "id": "centcom:ac36e57a7219302d",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2026-12-22T18:54:17.696762Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2612/DOD_112235069/DOD_112235069-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034145",
+        "remotePath": "archive/centcom/DOD_112235069-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112235069-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2612/1034145/DOD_112235069.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2026/12/22/1034145/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034145/centcom-commander-completed-middle-east-trip",
+      "summary": "Adm. Brad Cooper, CENTCOM commander, completed his latest trip to the Middle East, Dec. 22. He met with senior civilian and military leaders in Bahrain, Kuwait, Jordan and Israel while also visiting deployed U.S. troops. Cooper recognized more than 100 service members for outstan",
+      "title": "CENTCOM Commander Completed Middle East Trip"
+    },
     {
       "category": "Videos",
       "date": "2026-12-10",
