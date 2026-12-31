@@ -1,6 +1,38 @@
 {
-  "generatedAt": "2026-12-31T10:20:26.727351+00:00",
+  "generatedAt": "2026-12-31T18:29:31.723044+00:00",
   "records": [
+    {
+      "category": "News Articles",
+      "date": "2026-12-31",
+      "id": "centcom:bb74c51627135fb0",
+      "kind": "centcom_news_article",
+      "metadata": {
+        "articleId": "4687921",
+        "dateAccessed": "2026-12-31T18:29:06.003641Z",
+        "language": "English",
+        "section": "News Articles"
+      },
+      "path": "News Articles/2026/12/31/4687921_CENTCOM_Interagency_Partners_Seize_475_Million_in_Iranian_Cryptocurrency_for_Terrorism_Victims.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4687921/centcom-interagency-partners-seize-475-million-in-iranian-cryptocurrency-for-te/",
+      "summary": null,
+      "title": "CENTCOM, Interagency Partners Seize $475 Million in Iranian Cryptocurrency for Terrorism Victims"
+    },
+    {
+      "category": "Public Releases",
+      "date": "2026-12-31",
+      "id": "centcom:3a441be1c084ee65",
+      "kind": "centcom_public_release",
+      "metadata": {
+        "articleId": "4687921",
+        "dateAccessed": "2026-12-31T18:29:09.135734Z",
+        "language": "English",
+        "section": "Public Releases"
+      },
+      "path": "Public Releases/English/2026/12/31/4687921_CENTCOM_Interagency_Partners_Seize_475_Million_in_Iranian_Cryptocurrency_for_Terrorism_Victims.md",
+      "sourceUrl": "https://www.centcom.mil/MEDIA/PUBLIC-RELEASES/Article/4687921/centcom-interagency-partners-seize-475-million-in-iranian-cryptocurrency-for-te/",
+      "summary": null,
+      "title": "CENTCOM, Interagency Partners Seize $475 Million in Iranian Cryptocurrency for Terrorism Victims"
+    },
     {
       "category": "Videos",
       "date": "2026-12-28",
