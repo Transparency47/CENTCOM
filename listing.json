@@ -1,6 +1,63 @@
 {
-  "generatedAt": "2027-01-02T03:09:53.599391+00:00",
+  "generatedAt": "2027-01-02T11:10:52.040323+00:00",
   "records": [
+    {
+      "category": "Videos",
+      "date": "2027-01-02",
+      "id": "centcom:5da588307131abab",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2027-01-02T11:10:50.229481Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2701/DOD_112242979/DOD_112242979-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034789",
+        "remotePath": "archive/centcom/DOD_112242979-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112242979-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034789/DOD_112242979.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2027/01/02/1034789/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034789/us-service-members-launch-fighter-jets-sea",
+      "summary": "Photos of U.S. service members launching fighter jets from the sea during the opening hours of the resumption of Operation Epic Fury. (U.S. Central Command Video)",
+      "title": "U.S. Service Members Launch Fighter Jets from the Sea"
+    },
+    {
+      "category": "Videos",
+      "date": "2027-01-02",
+      "id": "centcom:461a1910c24dd0d5",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2027-01-02T11:10:47.735238Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2701/DOD_112242977/DOD_112242977-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034787",
+        "remotePath": "archive/centcom/DOD_112242977-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112242977-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034787/DOD_112242977.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2027/01/02/1034787/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034787/us-navy-launches-fighter-jets-and-tlams-during-resumption-operation-epic-fury",
+      "summary": "U.S. Navy forces from the USS Theodore Roosevelt (CVN 71) and USS George H.W. Bush (CVN 77) carrier strike groups launch fighter jets and Tomahawk Land Attack Missiles during the resumption of Operation Epic Fury. (U.S. Central Command Video)",
+      "title": "U.S. Navy Launches Fighter Jets and TLAMs During Resumption of Operation Epic Fury"
+    },
+    {
+      "category": "Videos",
+      "date": "2027-01-02",
+      "id": "centcom:986fac2a2cb9a954",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2027-01-02T11:10:51.305841Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2701/DOD_112243018/DOD_112243018-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034793",
+        "remotePath": "archive/centcom/DOD_112243018-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112243018-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034793/DOD_112243018.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2027/01/02/1034793/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034793/us-navy-destroyer-fires-tomahawk-land-attack-missiles",
+      "summary": "Tomahawk Land Attack Missiles are fired at Iranian military targets from a U.S. Navy destroyer in the Middle East during the resumption of Operation Epic Fury. (U.S. Central Command Video)",
+      "title": "U.S. Navy Destroyer Fires Tomahawk Land Attack Missiles"
+    },
     {
       "category": "Videos",
       "date": "2027-01-02",
@@ -19,6 +76,25 @@
       "sourceUrl": "https://www.dvidshub.net/video/1034786/us-forces-drop-gbu-43-massive-ordnance-air-blast-munition-iranian-island",
       "summary": "During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the",
       "title": "U.S. Forces Drop GBU-43 Massive Ordnance Air Blast Munition on Iranian island"
+    },
+    {
+      "category": "Videos",
+      "date": "2027-01-02",
+      "id": "centcom:06b7d14385b1bbb6",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2027-01-02T11:10:49.041963Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2701/DOD_112242978/DOD_112242978-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034788",
+        "remotePath": "archive/centcom/DOD_112242978-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112242978-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034788/DOD_112242978.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2027/01/02/1034788/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034788/us-forces-aggressively-strike-iranian-military-targets",
+      "summary": "U.S. forces aggressively strike Iranian military targets during the resumption of Operation Epic Fury. (U.S. Central Command Video)",
+      "title": "U.S. Forces Aggressively Strike Iranian Military Targets"
     },
     {
       "category": "Videos",
