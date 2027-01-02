@@ -1,6 +1,63 @@
 {
-  "generatedAt": "2027-01-01T22:35:40.514389+00:00",
+  "generatedAt": "2027-01-02T03:09:53.599391+00:00",
   "records": [
+    {
+      "category": "Videos",
+      "date": "2027-01-02",
+      "id": "centcom:20cc25b8418cfb16",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2027-01-02T03:09:52.832450Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2701/DOD_112242971/DOD_112242971-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034786",
+        "remotePath": "archive/centcom/DOD_112242971-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112242971-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034786/DOD_112242971.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2027/01/02/1034786/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034786/us-forces-drop-gbu-43-massive-ordnance-air-blast-munition-iranian-island",
+      "summary": "During the initial hour of CENTCOM's resumption of Operation Epic Fury, U.S. forces dropped a GBU-43 Massive Ordnance Air Blast munition on an Iranian island used by the Islamic Revolutionary Guard Corps (IRGC) to threaten regional neighbors and commercial shipping transiting the",
+      "title": "U.S. Forces Drop GBU-43 Massive Ordnance Air Blast Munition on Iranian island"
+    },
+    {
+      "category": "Videos",
+      "date": "2027-01-02",
+      "id": "centcom:c8a0065e5bbb874b",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2027-01-02T03:09:51.302035Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2701/DOD_112242970/DOD_112242970-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034785",
+        "remotePath": "archive/centcom/DOD_112242970-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112242970-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034785/DOD_112242970.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2027/01/02/1034785/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034785/destroyers-launch-tomahawk-land-attack-missiles-during-operation-epic-fury",
+      "summary": "Video of U.S. Navy destroyers launching Tomahawk Land Attack Missiles during the opening moments of the resumption of Operation Epic Fury. (U.S. Central Command Video)",
+      "title": "Destroyers Launch Tomahawk Land Attack Missiles During Operation Epic Fury"
+    },
+    {
+      "category": "Videos",
+      "date": "2027-01-02",
+      "id": "centcom:418ada2fef9dd0a7",
+      "kind": "centcom_video",
+      "metadata": {
+        "dateAccessed": "2027-01-02T03:09:49.856320Z",
+        "downloadUrl": "https://d34w7g4gy10iej.cloudfront.net/video/2701/DOD_112242959/DOD_112242959-1920x1080-6000k.mp4",
+        "dvidsVideoId": "1034784",
+        "remotePath": "archive/centcom/DOD_112242959-1920x1080-6000k.mp4",
+        "remoteUrl": "https://cdn.comparify.app/archive/centcom/DOD_112242959-1920x1080-6000k.mp4",
+        "section": "Videos",
+        "thumbnail": "https://d1ldvf68ux039x.cloudfront.net/thumbs/frames/video/2701/1034784/DOD_112242959.0000001/122x92_q95.jpg"
+      },
+      "path": "Videos/2027/01/02/1034784/README.md",
+      "sourceUrl": "https://www.dvidshub.net/video/1034784/centcom-initiates-major-combat-operations-against-irans-islamic-revolutionary-guard-corps-irgc",
+      "summary": "At the direction of the Commander in Chief, U.S. Central Command has initiated major combat operations against Iran's Islamic Revolutionary Guard Corps (IRGC). The operations are ongoing. Iranian civilians should take appropriate precautions by remaining indoors and staying away ",
+      "title": "CENTCOM Initiates Major Combat Operations Against Iran's Islamic Revolutionary Guard Corps (IRGC)"
+    },
     {
       "category": "Public Releases",
       "date": "2026-12-31",
